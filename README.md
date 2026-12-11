@@ -5,6 +5,8 @@
 ## Description
 Automatic real-time story file generation from React, Vue, Angular and Lit component files
 
+Project overview: [auto-story-generator on takumaru.dev](https://takumaru.dev/works/auto-story-generator)
+
 ## Getting Started
 ### 1. Install the package
 ```bash
